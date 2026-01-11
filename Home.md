@@ -1,4 +1,4 @@
-### 🚀 Roadmap & Améliorations Futures
+#  🚀 Roadmap & Améliorations Futures
 Ce document répertorie les fonctionnalités prévues pour l'évolution de la plateforme de gestion de projet. Elles sont classées par catégories pour faciliter le suivi du développement. Les pastilles vertes indiquent les fonctionnalités déjà déployées.
 
 ## 🏗️ 1. Gestion de Projet Avancée
