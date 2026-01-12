@@ -44,6 +44,7 @@ Renommer Gantt des taches => Gestions des Taches.
 *Catégorisé, les taches. 
 *Mettre un niveaux de priorité.
 *Mètres des sélecteurs pour filtrer les taches su prio, catégorie, responsable.  
+*Bloquer la creation d'une tache sans description, agent ou date.
  
 
 
