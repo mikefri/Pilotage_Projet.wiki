@@ -31,8 +31,8 @@ Terminé / Clôturé.
 *Rendre le projet blocable, pour aller dans les taches, si il a le statue terminé. 
 *La colonne du jour, mettre une couleur plus soutenue. 
 *Dans la vue semaine, mettre le numéro de la semaine.
-*Noté la date prévue de démaraage d'un projet si il y a une un recalage. ( Réfléchir a une autre Stratégie de garder les infos en mémoire. )
-
+*Noté la date prévue de démarrage d'un projet si il y a une un recalage. ( Réfléchir a une autre Stratégie de garder les infos en mémoire. )
+*Ajouter une double confirmation de suppression d'un projet. 
 
 
 # # Page taches : 
@@ -46,4 +46,9 @@ Renommer Gantt des taches => Gestions des Taches.
 *Mètres des sélecteurs pour filtrer les taches su prio, catégorie, responsable.  
  
 
+
+# # Page responsable : 
+
+Mettre en place un système de rôle : Admin et Membre
+Membre  : blocage de suppression des utilisateurs;
 
