@@ -1,5 +1,9 @@
 # Page index : 
 
+Renommer PILOTAGE Gantt => Gestion de projet
+Renommer 
+
+
 * Classer les projet par date de début du haut vers bas
 * Mettre un sélecteur afin de afficher que les projet d'un responsable
 * Remettre le % dans la barre de progression du projet. 
@@ -25,11 +29,21 @@ Terminé / Clôturé.
 
 
 *Rendre le projet blocable, pour aller dans les taches, si il a le statue terminé. 
-
 *La colonne du jour, mettre une couleur plus soutenue. 
-
 *Dans la vue semaine, mettre le numéro de la semaine.
-
 *Noté la date prévue de démaraage d'un projet si il y a une un recalage. ( Réfléchir a une autre Stratégie de garder les infos en mémoire. )
+
+
+
+# # Page taches : 
+
+Renommer Gantt des taches => Gestions des Taches.
+
+*Mettre une bulle sur la tache, qui reprend les précisions de la tache, par passage avec la sourie.
+*Mettre un indicateur de toutes les taches qui sont terminées dans les temps. 
+*Catégorisé, les taches. 
+*Mettre un niveaux de priorité.
+*Mètres des sélecteurs pour filtrer les taches su prio, catégorie, responsable.  
+ 
 
 
