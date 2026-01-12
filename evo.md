@@ -1,7 +1,9 @@
 # Page index : 
 
-Renommer PILOTAGE Gantt => Gestion de projet
-Renommer 
+Renommer PILOTAGE Gantt => Gestion de projet  FAit
+
+
+
 
 
 * Classer les projet par date de début du haut vers bas
