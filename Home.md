@@ -1,49 +1,59 @@
-#  🚀 Roadmap & Améliorations Futures
-Ce document répertorie les fonctionnalités prévues pour l'évolution de la plateforme de gestion de projet. Elles sont classées par catégories pour faciliter le suivi du développement. Les pastilles vertes indiquent les fonctionnalités déjà déployées.
+🚀 Roadmap : Optimisation du Système de Pilotage
+1. Page "Gestion de Projet" (Interface & Core)
+Anciennement : PILOTAGE Gantt
 
-## 🏗️ 1. Gestion de Projet Avancée
-L'objectif est de passer d'une simple liste de tâches à un outil de planification dynamique.
+🎨 Affichage et UI
+Identité : Renommage de l'onglet en "Gestion de projet".
 
-⚪ Gestion des Dépendances : Mise en place de liens logiques entre les tâches. Si la tâche "Fondations" prend du retard, la tâche "Murs" est automatiquement décalée.
+Tri Chronologique : Classement automatique par date de début (du haut vers le bas).
 
-⚪ Système de Priorités : Identification visuelle immédiate de l'urgence :
+Repères Visuels : * Mise en évidence (couleur soutenue) de la colonne du jour.
 
-🔴 Critique | 🟠 Moyenne | 🟢 Faible
+Affichage du numéro de semaine dans la vue hebdomadaire.
 
-⚪ Gestion Documentaire : Intégration de Firebase Storage pour joindre des fichiers (PDF, photos de chantier, devis) directement aux tâches.
+Data-Viz : Affichage du % d'avancement textuel à l'intérieur de la barre de progression.
 
-## 🤝 2. Collaboration & Notifications
-Améliorer la communication en temps réel entre les membres de l'équipe.
+📂 Segmentation (Taxonomie)
+Types de projets : Métiers, IT/Digitaux, Organisationnels, Maintenance/Run.
 
-⚪ Notifications Push : Alertes en cas d'assignation ou de retard de tâche (Web Push API).
+Priorisation : Grille P0 (Critique) à P3 (Faible).
 
-🟢 Historique (Logs) : Suivi des modifications : Qui a modifié quoi et quand ?
+Pipeline : Idée/Backlog ➔ Cadrage ➔ En cours ➔ En pause/Warning ➔ Terminé.
 
-## 📊 3. Analytics & Reporting (Vue Manager)
-Outils d'aide à la décision pour les chefs de projet.
+Filtre : Ajout d'un sélecteur dynamique par Responsable.
 
-⚪ Tableau de bord de charge : Visualisation de la charge de travail par utilisateur pour éviter le surmenage.
+🛡️ Sécurité & Logique métier
+Gestion des écarts : Système de Baseline (sauvegarde de la date de démarrage initiale pour comparaison avec le réel).
 
-⚪ Exports de Données :
+Intégrité : Verrouillage automatique des tâches dès que le projet passe au statut "Terminé".
 
-📥 PDF : Pour l'impression du planning Gantt.
+Anti-erreur : Double confirmation obligatoire pour toute suppression de projet.
 
-📥 Excel/CSV : Pour le traitement comptable ou les rapports officiels.
+2. Page "Gestion des Tâches"
+Anciennement : Gantt des tâches
 
-## 🎨 4. Optimisation UI/UX
-Rendre l'interface plus intuitive et moderne.
+🖱️ Expérience Utilisateur (UX)
+Quick View : Affichage des détails de la tâche via une infobulle au survol (hover).
 
-⚪ Interactivité Gantt : Implémentation du Drag & Drop pour modifier les dates directement sur la timeline.
+KPI Performance : Indicateur visuel (ex: pastille verte) pour les tâches clôturées dans les délais.
 
-⚪ Filtres Intelligents : Recherche par membre d'équipe, statut de tâche ou par plage de dates.
+Filtres avancés : Recherche par Priorité, Catégorie et Responsable.
 
-⚪ Confort Visuel : Ajout d'un Mode Sombre pour réduire la fatigue oculaire.
+📝 Rigueur de Saisie
+Champs Obligatoires : Blocage de l'enregistrement si l'un des trois champs suivants est vide : Description, Agent, ou Date.
 
-## 🛠️ 5. Robustesse Technique & Sécurité
-Garantir la fiabilité et l'intégrité des données.
+3. Administration & Rôles
+Rôle Admin : Full Access (Gestion des utilisateurs incluse).
 
-[!IMPORTANT] Mode Hors-ligne (Offline First) Utilisation de enablePersistence de Firebase pour permettre la saisie de données sans réseau.
+Rôle Membre : Droits d'édition standard, mais suppression d'utilisateurs impossible.
 
-⚪ Validation des comptes : Vérification systématique des adresses emails à l'inscription.
+📊 4. Analytics & Reporting (Vue Manager)
+Module d'aide à la décision et d'export.
 
-⚪ Optimisation du Service Worker : Mise en cache plus agressive des actifs statiques.
+📤 Exports de Données
+Format PDF : Mise en page optimisée pour l'impression et les comptes-rendus.
+
+Format Excel/CSV : Export des données brutes pour retraitement externe.
+
+📜 Audit & Transparence
+Logs (Historique) : Journalisation de toutes les modifications (Auteur, Date, Nature de la modification).
